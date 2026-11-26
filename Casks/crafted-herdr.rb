@@ -1,6 +1,6 @@
 cask "crafted-herdr" do
-  version "0.10.0"
-  sha256 "788dafcab7cf1b1b1c497009bc864bfcdd5f6297126a0015ea64865d236fee1f"
+  version "0.11.0"
+  sha256 "05f3310073d34e31a75e45f4a461948c262eaf161fd145e943bf71d26a67f4f6"
 
   url "https://github.com/valencar/crafted-herdr-ui/releases/download/v#{version}/Crafted.Herdr_#{version}_universal.dmg"
   name "Crafted Herdr"
